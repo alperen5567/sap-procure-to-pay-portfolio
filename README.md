@@ -103,18 +103,6 @@ PO 4500000005 | MAT-2002 | PO:100.0 GR:100.0 IR:0.0      | [PASS] Awaiting Invoi
 [CRITICAL_DEFICIT] MAT-1003 - Hidrolik Yag ISO VG 46: Current 90.0 (Safety: 100.0, Reorder: 300.0)
 ```
 
----
-
-## 💼 CV & LinkedIn İçin Örnek Proje Özeti
-
-> **SAP MM & Lojistik Süreç Analizi: Uçtan Uca Stok ve Satın Alma (P2P) Yönetimi**
-> - **Süreç Tasarımı:** Malzeme İhtiyaç Planlamasından (`ME51N`) Sipariş (`ME21N`), Mal Girişi (`MIGO - 101`) ve Lojistik Fatura Doğrulamasına (`MIRO`) kadar tüm P2P döngüsünü tasarladı.
-> - **3-Way Matching & Risk Kontrolü:** Sipariş, irsaliye ve fatura verileri arasındaki fiyat ve miktar sapmalarını analiz ederek SAP'de otomatik ödeme blokesi (`R` blokesi) mekanizmalarını modelledi.
-> - **Envanter ve Muhasebe Entegrasyonu:** Mal girişi ve fatura aşamalarında Stok (`BSX`), Fatura Provizyonu (`WRX`) ve Satıcı Cari (`KBS`) hesap entegrasyonlarını belgeledi; emniyet stoku seviyeleri için yeniden sipariş kontrollerini kurdu.
-> - **Teknolojiler & Araçlar:** SAP S/4HANA MM, SAP GUI, Fiori, OBYC Entegrasyonu, Python Veri Analitiği.
-
----
-
 ## 📚 Detaylı Dokümantasyon Bağlantıları
 
 - [01 - Business Blueprint & Organizasyon Yapısı](file:///Users/alperenyapici/Downloads/sap/docs/01_business_blueprint.md)
